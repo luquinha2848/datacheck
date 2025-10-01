@@ -1,0 +1,5 @@
+# Flask session files
+flask_session/
+
+# Log files
+*.log
